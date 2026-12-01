@@ -1,5 +1,7 @@
+<!-- ha-marketplace:exclude-start -->
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-phoenixbad/latest/phoenix_bad.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-phoenixbad/releases)
+<!-- ha-marketplace:exclude-end -->
 
 # Phönix Bad Home Assistant Sensor 🏊
 
@@ -35,13 +37,14 @@ The `phoenix_bad` sensor provides real-time occupancy information for the **Phö
 
 - **Occupancy Tracking**: Know how busy the pool or sauna is before you go.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation 🛠️
 
-### 1. Using HACS (Recommended)
+### 1. Using Home Assistant Marketplace (fka HACS) (Recommended)
 
-This integration works as a **Custom Repository** in HACS.
+This integration works as a **Custom Repository** in Home Assistant Marketplace (fka HACS).
 
-1.  Open HACS.
+1.  Open Home Assistant Marketplace (fka HACS).
 2.  Add Custom Repository: `https://github.com/FaserF/ha-phoenixbad` (Category: Integration).
 3.  Click **Download**.
 
@@ -52,6 +55,7 @@ This integration works as a **Custom Repository** in HACS.
 1.  Download the latest [Release](https://github.com/FaserF/ha-phoenixbad/releases/latest).
 2.  Extract the ZIP file.
 3.  Copy the `phoenix_bad` folder to `<config>/custom_components/`.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration ⚙️
 
