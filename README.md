@@ -31,8 +31,8 @@ The `phoenix_bad` sensor provides real-time occupancy information for the **Phö
 | **Trade Republic (Zinsen & kostenlose ETF-Sparpläne)** | Kompatibel mit Home Assistant Depot- & Cashflow-Sensoren | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/tr) |
 | **Finanzfluss Copilot Dashboard** | Automatische Konto-, Depot- & Freistellungsauftrag-Synchronisation | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/finanzfluss) |
 
-
 ---
+
 ## Features ✨
 
 - **Occupancy Tracking**: Know how busy the pool or sauna is before you go.
@@ -66,9 +66,11 @@ This integration works as a **Custom Repository** in Home Assistant Marketplace 
 [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=phoenix_bad)
 
 ### Configuration Variables
+
 None needed.
 
 ## Bug reporting
+
 Open an issue over at [github issues](https://github.com/FaserF/ha-phoenixbad/issues). Please prefer sending over a log with debugging enabled.
 
 To enable debugging enter the following in your configuration.yaml
@@ -82,4 +84,5 @@ logger:
 You can then find the log in the HA settings -> System -> Logs -> Enter "phoenix_bad" in the search bar -> "Load full logs"
 
 ## Thanks to
+
 The data is coming from the corresponding [phoenixbad.de](https://phoenixbad.de/) website.
