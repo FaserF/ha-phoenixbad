@@ -1,5 +1,7 @@
+<!-- ha-marketplace:exclude-start -->
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-phoenixbad/latest/phoenix_bad.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-phoenixbad/releases)
+<!-- ha-marketplace:exclude-end -->
 
 # Phönix Bad Home Assistant Sensor 🏊
 

@@ -1,17 +1,24 @@
 {
   "domain": "phoenix_bad",
-  "name": "Ph\u00f6nix-Bad Ottobrunn",
+  "name": "Phönix-Bad Ottobrunn",
+  "categories": [
+    "local_services",
+    "health_wellbeing"
+  ],
   "codeowners": [
     "@FaserF"
   ],
   "config_flow": true,
+  "connectivity": [
+    "cloud"
+  ],
   "dependencies": [],
   "documentation": "https://github.com/FaserF/ha-phoenixbad#readme",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/FaserF/ha-phoenixbad/issues",
+  "quality_scale": "platinum",
   "requirements": [
     "beautifulsoup4==4.15.0"
   ],
-  "version": "1.3.4-dev0",
-  "quality_scale": "platinum"
+  "version": "1.3.4-dev0"
 }

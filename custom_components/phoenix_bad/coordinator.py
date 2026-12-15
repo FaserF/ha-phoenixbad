@@ -7,7 +7,10 @@ from datetime import timedelta
 
 import aiohttp
 from homeassistant.core import HomeAssistant
-from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
+from homeassistant.helpers.update_coordinator import (
+    DataUpdateCoordinator,
+    UpdateFailedUnreachable,
+)
 
 from .api import OccupancyData, PhoenixBadApiClient, PhoenixBadApiError
 from .const import DEFAULT_SCAN_INTERVAL, DOMAIN
@@ -54,4 +57,4 @@ class PhoenixBadCoordinator(DataUpdateCoordinator[dict[str, OccupancyData]]):
             _LOGGER.debug("Successfully fetched data for %d areas", len(data))
             return data
         except PhoenixBadApiError as err:
-            raise UpdateFailed(f"Error communicating with API: {err}") from err
+            raise UpdateFailedUnreachable(f"Error communicating with API: {err}") from err
