@@ -9,7 +9,7 @@ import aiohttp
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.update_coordinator import (
     DataUpdateCoordinator,
-    UpdateFailedUnreachable,
+    UpdateFailed,
 )
 
 from .api import OccupancyData, PhoenixBadApiClient, PhoenixBadApiError
@@ -57,4 +57,4 @@ class PhoenixBadCoordinator(DataUpdateCoordinator[dict[str, OccupancyData]]):
             _LOGGER.debug("Successfully fetched data for %d areas", len(data))
             return data
         except PhoenixBadApiError as err:
-            raise UpdateFailedUnreachable(f"Error communicating with API: {err}") from err
+            raise UpdateFailed(f"Error communicating with API: {err}") from err
