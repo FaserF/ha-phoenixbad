@@ -5,10 +5,23 @@
       "user": {
         "title": "Set up Phoenix-Bad",
         "description": "Configure your Phoenix-Bad sensor."
+      },
+      "privacy": {
+        "title": "Data Processing & Privacy",
+        "description": "**{integration_name}** — Transparency Summary:\n\n- **Data processed:** {data_scope}\n- **Destination:** {destination}\n- **Update frequency:** {frequency}\n- **Local storage:** {storage}",
+        "data": {
+          "privacy_accepted": "I understand and accept this data processing"
+        }
       }
     },
     "abort": {
       "already_configured": "A Phoenix bath sensor is already configured. Please remove the existing configuration to add a new one."
+    },
+    "error": {
+      "privacy_required": "Please confirm the data processing notice to continue.",
+      "cannot_connect": "Failed to connect. Please check host, network, or service availability.",
+      "invalid_auth": "Invalid authentication credentials.",
+      "unknown": "Unexpected error occurred."
     }
   }
 }
