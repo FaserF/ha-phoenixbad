@@ -1,6 +1,6 @@
 {
   "domain": "phoenix_bad",
-  "name": "Ph\u00f6nix-Bad Ottobrunn",
+  "name": "Phönix-Bad Ottobrunn",
   "categories": [
     "health_wellbeing",
     "water.pools_spas"
@@ -16,7 +16,7 @@
     "http",
     "panel_custom"
   ],
-  "documentation": "https://github.com/FaserF/ha-phoenixbad#readme",
+  "documentation": "https://faserf.github.io/ha-phoenixbad/",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/FaserF/ha-phoenixbad/issues",
   "quality_scale": "platinum",

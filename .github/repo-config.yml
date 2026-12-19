@@ -27,3 +27,22 @@ frontend:
   mode: ha-panel
   panel:
     show_in_sidebar: false
+deprecated: false
+pages:
+  enabled: true
+sponsors:
+  enabled: true
+  github: FaserF
+  paypal: FaserF
+readme:
+  managed: true
+  owner: FaserF
+  repo_name: ha-phoenixbad
+  title: Phönix-Bad Ottobrunn
+  tagline: Homeassistant Integration for Phönix Bad Ottobrunn occupancy
+  docs_url: https://faserf.github.io/ha-phoenixbad/
+  banner:
+    mode: capsule
+  quick_links: true
+  show_support: true
+  show_agent_commands: true
