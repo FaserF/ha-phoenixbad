@@ -30,15 +30,22 @@ DEFAULT_HEADERS = {
 DEFAULT_TIMEOUT = 5
 
 
-class PhoenixBadApiError(Exception):
+from .scraping_base import (
+    ScrapingConnectionError,
+    ScrapingError,
+    ScrapingParseError,
+)
+
+
+class PhoenixBadApiError(ScrapingError):
     """Base exception for Phoenix-Bad API errors."""
 
 
-class PhoenixBadConnectionError(PhoenixBadApiError):
+class PhoenixBadConnectionError(PhoenixBadApiError, ScrapingConnectionError):
     """Exception raised when connection to API fails."""
 
 
-class PhoenixBadParseError(PhoenixBadApiError):
+class PhoenixBadParseError(PhoenixBadApiError, ScrapingParseError):
     """Exception raised when parsing API response fails."""
 
 
