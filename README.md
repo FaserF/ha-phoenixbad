@@ -1,5 +1,11 @@
 <!-- readme:header-start -->
-# ha-phoenixbad
+<!-- ha-marketplace:exclude-start -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=Ph%C3%B6nix-Bad%20Ottobrunn&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Homeassistant%20Integration%20for%20Ph%C3%B6nix%20Bad%20Ottobrunn%20occupancy&descAlignY=68&descSize=18" alt="Phönix-Bad Ottobrunn Banner" width="100%">
+</p>
+<!-- ha-marketplace:exclude-end -->
+
+# Phönix-Bad Ottobrunn
 
 <!-- ha-marketplace:exclude-start -->
 [![CI](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml)
@@ -8,22 +14,28 @@
 [![License](https://img.shields.io/github/license/FaserF/ha-phoenixbad.svg?style=flat-square)](LICENSE)
 [![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-phoenixbad&category=integration)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=phoenix_bad)
+[![Documentation](https://img.shields.io/badge/docs-Astro_Starlight-blue.svg?style=flat-square)](https://faserf.github.io/ha-phoenixbad/)
 <!-- ha-marketplace:exclude-end -->
+
+Homeassistant Integration for Phönix Bad Ottobrunn occupancy
 
 ## 🧭 Quick Links
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [📖 Repository](https://github.com/FaserF/ha-phoenixbad) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-phoenixbad/issues) |
-| [🛡️ Security](SECURITY.md) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+| [📖 Docs](https://faserf.github.io/ha-phoenixbad/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-phoenixbad/issues) |
+| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
 <!-- readme:header-end -->
 
+<!-- readme:docs-start -->
+## 📖 Documentation & Guides
+
+> Browse the interactive documentation UI at **[https://faserf.github.io/ha-phoenixbad/](https://faserf.github.io/ha-phoenixbad/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+
+[🛡️ Security](https://faserf.github.io/ha-phoenixbad/security/)
+<!-- readme:docs-end -->
+
 <!-- readme:custom-start -->
-<!-- ha-marketplace:exclude-start -->
-<!-- ha-marketplace:exclude-end -->
-
-# Phönix Bad Home Assistant Sensor 🏊
-
 The `phoenix_bad` sensor provides real-time occupancy information for the **Phönix Bad Ottobrunn**.
 
 ---
@@ -114,6 +126,8 @@ The data is coming from the corresponding [phoenixbad.de](https://phoenixbad.de/
 3. Download the integration and restart Home Assistant.
 4. Add the integration via **Settings → Devices & Services → Add Integration** (`phoenix_bad`).
 
+> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://fabiseitz.de/ha](https://fabiseitz.de/ha)
+
 <!-- ha-marketplace:exclude-end -->
 <!-- readme:install-end -->
 
@@ -128,6 +142,8 @@ The data is coming from the corresponding [phoenixbad.de](https://phoenixbad.de/
 [![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
 
 </div>
+
+More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
