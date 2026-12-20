@@ -40,19 +40,6 @@ The `phoenix_bad` sensor provides real-time occupancy information for the **Phö
 
 ---
 
-## ❤️ Support This Project
-
-> I maintain this integration in my **free time alongside my regular job** — bug hunting, new features, and testing on real hardware. Test devices cost money, and every donation helps me stay independent and free up more time for open-source work.
->
-> Donations are completely voluntary — but the more support I receive, the less I depend on other income sources and the more time I can realistically invest into these GitHub projects. 💪
-
-<div align="center">
-
-
-</div>
-
----
-
 ## 🔌 Recommended Hardware & Ecosystem Links
 
 | Device / Service | Integration Use Case | Link |
@@ -67,30 +54,11 @@ The `phoenix_bad` sensor provides real-time occupancy information for the **Phö
 - **Occupancy Tracking**: Know how busy the pool or sauna is before you go.
 
 <!-- ha-marketplace:exclude-start -->
-## Installation 🛠️
-
-### 1. Using Home Assistant Marketplace (fka HACS) (Recommended)
-
-This integration works as a **Custom Repository** in Home Assistant Marketplace (fka HACS).
-
-1.  Open Home Assistant Marketplace (fka HACS).
-2.  Add Custom Repository: `https://github.com/FaserF/ha-phoenixbad` (Category: Integration).
-3.  Click **Download**.
-
-
-### 2. Manual Installation
-
-1.  Download the latest [Release](https://github.com/FaserF/ha-phoenixbad/releases/latest).
-2.  Extract the ZIP file.
-3.  Copy the `phoenix_bad` folder to `<config>/custom_components/`.
-<!-- ha-marketplace:exclude-end -->
-
 ## Configuration ⚙️
 
 1.  Go to **Settings** -> **Devices & Services**.
 2.  Click **Add Integration**.
 3.  Search for "Phönix Bad Ottobrunn".
-
 
 ### Configuration Variables
 
@@ -143,7 +111,7 @@ The data is coming from the corresponding [phoenixbad.de](https://phoenixbad.de/
 
 </div>
 
-More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
+More sponsorship options: [https://github.com/sponsors/FaserF](https://github.com/sponsors/FaserF)
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
