@@ -21,8 +21,7 @@
   "issue_tracker": "https://github.com/FaserF/ha-phoenixbad/issues",
   "quality_scale": "platinum",
   "requirements": [
-    "beautifulsoup4>=4.15.0",
-    "faserf-ha-templates@https://github.com/FaserF/repo-template/releases/download/v2.4.0/faserf_ha_templates-2.4.0-py3-none-any.whl"
+    "beautifulsoup4>=4.15.0"
   ],
   "version": "1.3.4-dev0"
 }
