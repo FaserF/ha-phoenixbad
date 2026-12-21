@@ -40,7 +40,7 @@ class PhoenixBadSensor(CoordinatorEntity, SensorEntity):
         super().__init__(coordinator)
         self._sensor_type = sensor_type
         self._attr_unique_id = f"phoenixbad_{sensor_type}_occupancy"
-        self._attr_unit_of_measurement = "%"
+        self._attr_native_unit_of_measurement = "%"
 
     @property
     def device_info(self) -> Any:
