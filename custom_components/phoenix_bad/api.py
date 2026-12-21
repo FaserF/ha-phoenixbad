@@ -169,8 +169,8 @@ class PhoenixBadApiClient:
 
             # Find the outer wrapper div with data-free attribute
             # We first try the specific class, then fall back to any element with data-free
-            outer_div = soup.find("div", class_="outer_wrapper") or soup.find(
-                attrs={"data-free": True}
+            outer_div = soup.find("div", class_="outer_wrapper") or soup.select_one(
+                "[data-free]"
             )
 
             if not outer_div:
@@ -206,9 +206,9 @@ class PhoenixBadApiClient:
 
             # Get occupied percentage from style attribute
             # We look for the inner_wrapper, but fall back to searching children for width
-            inner_div = outer_div.find("div", class_="inner_wrapper") or outer_div.find(
-                attrs={"style": re.compile(r"width")}
-            )
+            inner_div = outer_div.find(
+                "div", class_="inner_wrapper"
+            ) or outer_div.select_one("[style*='width']")
 
             if not inner_div:
                 # No visitors or different structure, try to find width in whole HTML

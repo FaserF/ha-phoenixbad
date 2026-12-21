@@ -1,3 +1,5 @@
+from typing import Any
+
 """Sensor platform for Phoenix-Bad Ottobrunn."""
 
 import logging
@@ -16,7 +18,7 @@ _LOGGER = logging.getLogger(__name__)
 
 async def async_setup_entry(
     hass: HomeAssistant, entry: ConfigEntry, async_add_entities: AddEntitiesCallback
-):
+) -> None:
     """Set up Phönix Bad sensors from a config entry."""
     _LOGGER.debug("Setting up Phönix Bad sensors...")
     coordinator: PhoenixBadCoordinator = hass.data[DOMAIN][entry.entry_id]
@@ -42,7 +44,7 @@ class PhoenixBadSensor(CoordinatorEntity, SensorEntity):
         self._attr_unit_of_measurement = "%"
 
     @property
-    def device_info(self):
+    def device_info(self) -> Any:
         """Return device information."""
         from .const import MANUFACTURER, MODEL, WEBSITE_URL
 
@@ -56,14 +58,14 @@ class PhoenixBadSensor(CoordinatorEntity, SensorEntity):
         }
 
     @property
-    def native_value(self):
+    def native_value(self) -> Any:
         """Return the state of the sensor."""
         if not self.coordinator.data or self._sensor_type not in self.coordinator.data:
             return None
         return round(self.coordinator.data[self._sensor_type].percentage)
 
     @property
-    def extra_state_attributes(self):
+    def extra_state_attributes(self) -> Any:
         """Return the state attributes."""
         if not self.coordinator.data or self._sensor_type not in self.coordinator.data:
             return {}

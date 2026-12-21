@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+from typing import Any
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
@@ -17,13 +18,13 @@ _LOGGER = logging.getLogger(__name__)
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
 
-async def async_setup(hass: HomeAssistant, config: dict):  # pylint: disable=unused-argument
+async def async_setup(hass: HomeAssistant, config: dict) -> Any:  # pylint: disable=unused-argument
     """Set up Phönix-Bad integration."""
     _LOGGER.debug("Phönix-Bad integration setup called.")
     return True
 
 
-async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
+async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> Any:
     """Set up Phönix-Bad from a config entry."""
     _LOGGER.debug("Setting up Phönix-Bad entry with entry_id: %s", entry.entry_id)
 
@@ -46,7 +47,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
     return True
 
 
-async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry):
+async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> Any:
     """Unload Phönix-Bad config entry."""
     _LOGGER.debug("Unloading Phönix-Bad entry with entry_id: %s", entry.entry_id)
 

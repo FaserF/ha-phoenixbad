@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from typing import Any
+
 import homeassistant.helpers.config_validation as cv
 
 from .config_flow_base import BaseConfigFlow
@@ -15,7 +17,7 @@ class PhoenixBadConfigFlow(BaseConfigFlow, domain=DOMAIN):  # type: ignore
 
     VERSION = 1
 
-    async def async_step_user(self, user_input=None):
+    async def async_step_user(self, user_input: Any = None) -> Any:
         """Handle the initial step."""
         if self._async_current_entries():
             return self.async_abort(reason="already_configured")
@@ -25,6 +27,6 @@ class PhoenixBadConfigFlow(BaseConfigFlow, domain=DOMAIN):  # type: ignore
 
         return self.async_show_form(step_id="user")
 
-    async def async_step_import(self, user_input=None):
+    async def async_step_import(self, user_input: Any = None) -> Any:
         """Handle the import step."""
         return self.async_create_entry(title="Phoenix Bad", data=user_input or {})
