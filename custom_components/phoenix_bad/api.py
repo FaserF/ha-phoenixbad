@@ -1,4 +1,4 @@
-"""API client for Phoenix-Bad Ottobrunn."""
+﻿"""API client for Phoenix-Bad Ottobrunn."""
 
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ DEFAULT_HEADERS = {
 DEFAULT_TIMEOUT = 5
 
 
-from .scraping_base import (
+from .scraping_base import (  # noqa: E402
     ScrapingConnectionError,
     ScrapingError,
     ScrapingParseError,
