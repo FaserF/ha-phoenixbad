@@ -1,8 +1,7 @@
-from typing import Any
-
 """Sensor platform for Phoenix-Bad Ottobrunn."""
 
 import logging
+from typing import Any
 
 from homeassistant.components.sensor import SensorEntity
 from homeassistant.config_entries import ConfigEntry
