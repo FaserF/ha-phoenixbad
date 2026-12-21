@@ -1,4 +1,4 @@
-﻿"""API client for Phoenix-Bad Ottobrunn."""
+"""API client for Phoenix-Bad Ottobrunn."""
 
 from __future__ import annotations
 
