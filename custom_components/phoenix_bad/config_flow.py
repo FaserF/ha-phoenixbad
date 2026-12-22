@@ -39,7 +39,11 @@ class PhoenixBadConfigFlow(BaseConfigFlow, domain=DOMAIN):  # type: ignore
         return self.async_show_form(
             step_id="reconfigure",
             data_schema=vol.Schema(
-                {vol.Optional("scan_interval", default=5): build_number_selector(1, 60, unit="min")}
+                {
+                    vol.Optional("scan_interval", default=5): build_number_selector(
+                        1, 60, unit="min"
+                    )
+                }
             ),
         )
 
@@ -65,7 +69,8 @@ class PhoenixBadOptionsFlow(BaseOptionsFlow):
             data_schema=vol.Schema(
                 {
                     vol.Optional(
-                        "scan_interval", default=int(self.get_option("scan_interval", 5))
+                        "scan_interval",
+                        default=int(self.get_option("scan_interval", 5)),
                     ): build_number_selector(1, 60, unit="min")
                 }
             ),
