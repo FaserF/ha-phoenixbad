@@ -12,6 +12,10 @@
         "data": {
           "privacy_accepted": "Ich habe die Datenverarbeitung verstanden und akzeptiere sie"
         }
+      },
+      "reconfigure": {
+        "title": "Neu konfigurieren",
+        "description": "Integrationseinstellungen aktualisieren."
       }
     },
     "abort": {
@@ -37,6 +41,14 @@
       "validating": "Zugangsdaten werden geprüft und Metadaten geladen...",
       "authenticating": "Authentifizierung läuft...",
       "loading": "Optionen und Dienstfunktionen werden geladen..."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen",
+        "description": "Integrationsoptionen konfigurieren."
+      }
     }
   }
 }

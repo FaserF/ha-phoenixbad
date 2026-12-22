@@ -1,0 +1,18 @@
+line_limit:
+  exclude:
+  - path: custom_components/phoenix_bad/static/panel/phoenix-bad-panel.js
+    reason: legacy pre-v8 file pending modular split
+  - path: coverage.xml
+    reason: legacy pre-v8 file pending modular split
+  - path: custom_components/phoenix_bad/config_flow_introspection.py
+    reason: legacy pre-v8 file pending modular split
+  - path: frontend/shared/ha-ui/overview-view.ts
+    reason: legacy pre-v8 file pending modular split
+  - path: frontend/shared/ha-ui/chat.ts
+    reason: legacy pre-v8 file pending modular split
+  - path: custom_components/phoenix_bad/config_flow_helpers.py
+    reason: legacy pre-v8 file pending modular split
+  - path: custom_components/phoenix_bad/config_flow_base.py
+    reason: legacy pre-v8 file pending modular split
+  - path: frontend/shared/ha-ui/panel-shell/styles.ts
+    reason: legacy pre-v8 file pending modular split

@@ -12,6 +12,10 @@
         "data": {
           "privacy_accepted": "I understand and accept this data processing"
         }
+      },
+      "reconfigure": {
+        "title": "Reconfigure",
+        "description": "Update integration settings."
       }
     },
     "abort": {
@@ -37,6 +41,14 @@
       "validating": "Validating credentials and fetching metadata...",
       "authenticating": "Authenticating with service...",
       "loading": "Loading options and service capabilities..."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "description": "Configure integration options."
+      }
     }
   }
 }
