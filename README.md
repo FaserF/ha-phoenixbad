@@ -44,7 +44,7 @@ Homeassistant Integration for Phönix Bad Ottobrunn occupancy (`v1.3.4-dev0`)
 - **Type:** `ha-integration`
 - **Repository:** `https://github.com/FaserF/ha-phoenixbad`
 - **HA Domain:** `phoenix_bad` (`cloud_polling`)
-- **Detected CLI Flags:** 3 option(s)
+- **Detected CLI Flags:** 18 option(s)
 
 ## 📋 Prerequisites
 
