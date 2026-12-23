@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "domain": "phoenix_bad",
+  "integration_name": "Phönix-Bad Ottobrunn",
+  "panel": {
+    "element": "phoenix-bad-panel",
+    "entry": "custom_components/phoenix_bad/static/panel/phoenix-bad-panel.js",
+    "title": "Phönix-Bad Ottobrunn"
+  },
+  "config_entries": [
+    {
+      "entry_id": "phoenix_bad_demo_entry",
+      "domain": "phoenix_bad",
+      "title": "Phönix-Bad Ottobrunn (Demo)",
+      "state": "loaded",
+      "supports_options": true
+    }
+  ],
+  "devices": [
+    {
+      "id": "phoenix_bad_demo_device",
+      "name": "Phönix-Bad Ottobrunn Hub",
+      "manufacturer": "FaserF",
+      "model": "Phönix-Bad Ottobrunn",
+      "sw_version": "1.0.0",
+      "identifiers": [["phoenix_bad", "demo"]]
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "sensor.phoenix_bad_status",
+      "platform": "phoenix_bad",
+      "device_id": "phoenix_bad_demo_device",
+      "config_entry_id": "phoenix_bad_demo_entry",
+      "name": "Status",
+      "original_name": "Status",
+      "disabled_by": null
+    },
+    {
+      "entity_id": "switch.phoenix_bad_enabled",
+      "platform": "phoenix_bad",
+      "device_id": "phoenix_bad_demo_device",
+      "config_entry_id": "phoenix_bad_demo_entry",
+      "name": "Enabled",
+      "original_name": "Enabled",
+      "disabled_by": null
+    }
+  ],
+  "states": {
+    "sensor.phoenix_bad_status": {
+      "entity_id": "sensor.phoenix_bad_status",
+      "state": "Connected",
+      "attributes": { "friendly_name": "Status" },
+      "last_changed": "2026-12-21T10:00:00+00:00",
+      "last_updated": "2026-12-21T10:00:00+00:00"
+    },
+    "switch.phoenix_bad_enabled": {
+      "entity_id": "switch.phoenix_bad_enabled",
+      "state": "on",
+      "attributes": { "friendly_name": "Enabled" },
+      "last_changed": "2026-12-21T10:00:00+00:00",
+      "last_updated": "2026-12-21T10:00:00+00:00"
+    }
+  },
+  "options_flow": {
+    "flow_id": "phoenix_bad_demo_flow",
+    "type": "form",
+    "step_id": "init",
+    "data_schema": [
+      { "name": "scan_interval", "type": "integer", "default": 30, "description": { "suggested_value": 30 } }
+    ]
+  },
+  "translations": {},
+  "ws_responses": {},
+  "scenarios": {
+    "default": { "label": "Normal Operation", "states": {} },
+    "attention": {
+      "label": "Warning State",
+      "states": {
+        "sensor.phoenix_bad_status": { "state": "Degraded", "attributes": { "friendly_name": "Status" } }
+      }
+    }
+  }
+}
