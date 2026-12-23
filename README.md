@@ -35,53 +35,51 @@ Homeassistant Integration for Phönix Bad Ottobrunn occupancy
 [🛡️ Security](https://faserf.github.io/ha-phoenixbad/security/)
 <!-- readme:docs-end -->
 
-<!-- readme:custom-start -->
-The `phoenix_bad` sensor provides real-time occupancy information for the **Phönix Bad Ottobrunn**.
+<!-- readme:auto-start -->
 
----
+## 🏗️ Architecture Overview
 
-## 🔌 Recommended Hardware & Ecosystem Links
+Homeassistant Integration for Phönix Bad Ottobrunn occupancy (`v1.3.4-dev0`)
 
-| Device / Service | Integration Use Case | Link |
+- **Type:** `ha-integration`
+- **Repository:** `https://github.com/FaserF/ha-phoenixbad`
+- **HA Domain:** `phoenix_bad` (`cloud_polling`)
+- **Detected CLI Flags:** 3 option(s)
+
+## 📋 Prerequisites
+
+- Home Assistant `2025.1.0+`
+- HACS / Home Assistant Marketplace (recommended) or manual copy
+
+## 🚀 Quickstart
+
+1. Install via **Home Assistant Marketplace (fka HACS)** or copy `custom_components/phoenix_bad` into your HA `/config/custom_components/`.
+2. Restart Home Assistant.
+3. Go to **Settings → Devices & Services → Add Integration** and select **Phönix-Bad Ottobrunn**.
+
+## ⚙️ Configuration
+
+| Key | Scope | Type | Description |
+| :--- | :--- | :--- | :--- |
+| `privacy_accepted` | `config:privacy` | `string/auto` | I understand and accept this data processing |
+
+## 🔗 Automatic FaserF Ecosystem Connectors
+
+| Connector | Protocol | Integration |
 | :--- | :--- | :--- |
-| **Trade Republic (Zinsen & kostenlose ETF-Sparpläne)** | Kompatibel mit Home Assistant Depot- & Cashflow-Sensoren | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/tr) |
-| **Finanzfluss Copilot Dashboard** | Automatische Konto-, Depot- & Freistellungsauftrag-Synchronisation | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/finanzfluss) |
+| **Home Assistant Supervisor / Core** | `native` | Standardized `faserf-ha-templates` / `faserf-addon-sdk` lifecycle & repairs |
 
----
+## 🛠️ Troubleshooting
 
-## Features ✨
+- `cannot_connect`: Failed to connect. Please check host, network, or service availability.
+- `invalid_auth`: Invalid authentication credentials.
+- `invalid_url`: Invalid URL format.
+- `no_results`: No matching results found. Please adjust your search.
+- `privacy_required`: Please confirm the data processing notice to continue.
+- `timeout`: Connection timed out. Please try again.
+- `unknown`: Unexpected error occurred.
 
-- **Occupancy Tracking**: Know how busy the pool or sauna is before you go.
-
-<!-- ha-marketplace:exclude-start -->
-## Configuration ⚙️
-
-1.  Go to **Settings** -> **Devices & Services**.
-2.  Click **Add Integration**.
-3.  Search for "Phönix Bad Ottobrunn".
-
-### Configuration Variables
-
-None needed.
-
-## Bug reporting
-
-Open an issue over at [github issues](https://github.com/FaserF/ha-phoenixbad/issues). Please prefer sending over a log with debugging enabled.
-
-To enable debugging enter the following in your configuration.yaml
-
-```yaml
-logger:
-    logs:
-        custom_components.phoenix_bad: debug
-```
-
-You can then find the log in the HA settings -> System -> Logs -> Enter "phoenix_bad" in the search bar -> "Load full logs"
-
-## Thanks to
-
-The data is coming from the corresponding [phoenixbad.de](https://phoenixbad.de/) website.
-<!-- readme:custom-end -->
+<!-- readme:auto-end -->
 
 <!-- readme:install-start -->
 <!-- ha-marketplace:exclude-start -->
