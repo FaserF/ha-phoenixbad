@@ -144,11 +144,11 @@ class PhoenixBadApiClient:
 
         except aiohttp.ClientError as err:
             error_msg = f"Connection error: {err}"
-            _LOGGER.error("Failed to fetch %s data: %s", area_name, error_msg)
+            _LOGGER.debug("Failed to fetch %s data: %s", area_name, error_msg)
             raise PhoenixBadConnectionError(error_msg) from err
         except TimeoutError as err:
             error_msg = "Request timeout"
-            _LOGGER.error("Failed to fetch %s data: %s", area_name, error_msg)
+            _LOGGER.debug("Failed to fetch %s data: %s", area_name, error_msg)
             raise PhoenixBadConnectionError(error_msg) from err
 
     def _parse_response(self, html: str, area_name: str) -> OccupancyData:
@@ -269,12 +269,12 @@ class PhoenixBadApiClient:
         result: dict[str, OccupancyData] = {}
 
         if isinstance(pool_data, BaseException):
-            _LOGGER.error("Failed to fetch pool data: %s", pool_data)
+            _LOGGER.debug("Failed to fetch pool data: %s", pool_data)
         else:
             result["pool"] = pool_data
 
         if isinstance(sauna_data, BaseException):
-            _LOGGER.error("Failed to fetch sauna data: %s", sauna_data)
+            _LOGGER.debug("Failed to fetch sauna data: %s", sauna_data)
         else:
             result["sauna"] = sauna_data
 
