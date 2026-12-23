@@ -64,5 +64,7 @@ class PhoenixBadCoordinator(DataUpdateCoordinator[dict[str, OccupancyData]]):
         except PhoenixBadApiError as err:
             msg = f"{type(err).__name__}: {err}" if str(err) else type(err).__name__
             if any(k in msg.lower() for k in ("timeout", "connect", "unreachable")):
-                raise UpdateFailedUnreachable(f"Phoenix Bad unreachable: {msg}") from err
+                raise UpdateFailedUnreachable(
+                    f"Phoenix Bad unreachable: {msg}"
+                ) from err
             raise UpdateFailed(f"Error communicating with API: {msg}") from err
