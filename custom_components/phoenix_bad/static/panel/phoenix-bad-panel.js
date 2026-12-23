@@ -325,32 +325,37 @@ var re = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 		{
 			id: "documentation-guides",
 			title: "📖 Documentation & Guides",
-			html: "<p>&gt; Browse the interactive documentation UI at <strong><a href=\"https://faserf.github.io/ha-phoenixbad/\" target=\"_blank\" rel=\"noopener noreferrer\">https://faserf.github.io/ha-phoenixbad/</a></strong> — featuring full-text search, dark/light mode, configuration guides, and FAQ.</p>\n<p><a href=\"https://faserf.github.io/ha-phoenixbad/security/\" target=\"_blank\" rel=\"noopener noreferrer\">🛡️ Security</a></p>\n<p>The <code>phoenix_bad</code> sensor provides real-time occupancy information for the <strong>Phönix Bad Ottobrunn</strong>.</p>\n<p>---</p>"
+			html: "<p>&gt; Browse the interactive documentation UI at <strong><a href=\"https://faserf.github.io/ha-phoenixbad/\" target=\"_blank\" rel=\"noopener noreferrer\">https://faserf.github.io/ha-phoenixbad/</a></strong> — featuring full-text search, dark/light mode, configuration guides, and FAQ.</p>\n<p><a href=\"https://faserf.github.io/ha-phoenixbad/security/\" target=\"_blank\" rel=\"noopener noreferrer\">🛡️ Security</a></p>"
 		},
 		{
-			id: "recommended-hardware-ecosystem-links",
-			title: "🔌 Recommended Hardware & Ecosystem Links",
-			html: "<p>| Device / Service | Integration Use Case | Link |</p>\n<p>| :--- | :--- | :--- |</p>\n<p>| <strong>Trade Republic (Zinsen &amp; kostenlose ETF-Sparpläne)</strong> | Kompatibel mit Home Assistant Depot- &amp; Cashflow-Sensoren | <a href=\"https://fabiseitz.de/go/tr\" target=\"_blank\" rel=\"noopener noreferrer\">Offizielle Geräte-Seite →</a> |</p>\n<p>| <strong>Finanzfluss Copilot Dashboard</strong> | Automatische Konto-, Depot- &amp; Freistellungsauftrag-Synchronisation | <a href=\"https://fabiseitz.de/go/finanzfluss\" target=\"_blank\" rel=\"noopener noreferrer\">Offizielle Geräte-Seite →</a> |</p>\n<p>---</p>"
+			id: "architecture-overview",
+			title: "🏗️ Architecture Overview",
+			html: "<p>Homeassistant Integration for Phönix Bad Ottobrunn occupancy (<code>v1.3.4-dev0</code>)</p>\n<ul>\n<li><strong>Type:</strong> <code>ha-integration</code></li>\n<li><strong>Repository:</strong> <code>https://github.com/FaserF/ha-phoenixbad</code></li>\n<li><strong>HA Domain:</strong> <code>phoenix_bad</code> (<code>cloud_polling</code>)</li>\n<li><strong>Detected CLI Flags:</strong> 18 option(s)</li>\n</ul>"
 		},
 		{
-			id: "features",
-			title: "Features ✨",
-			html: "<ul>\n<li><strong>Occupancy Tracking</strong>: Know how busy the pool or sauna is before you go.</li>\n</ul>"
+			id: "prerequisites",
+			title: "📋 Prerequisites",
+			html: "<ul>\n<li>Home Assistant <code>2025.1.0+</code></li>\n<li>HACS / Home Assistant Marketplace (recommended) or manual copy</li>\n</ul>"
+		},
+		{
+			id: "quickstart",
+			title: "🚀 Quickstart",
+			html: "<p>1. Install via <strong>Home Assistant Marketplace (fka HACS)</strong> or copy <code>custom_components/phoenix_bad</code> into your HA <code>/config/custom_components/</code>.</p>\n<p>2. Restart Home Assistant.</p>\n<p>3. Go to <strong>Settings → Devices &amp; Services → Add Integration</strong> and select <strong>Phönix-Bad Ottobrunn</strong>.</p>"
 		},
 		{
 			id: "configuration",
-			title: "Configuration ⚙️",
-			html: "<p>1.  Go to <strong>Settings</strong> -&gt; <strong>Devices &amp; Services</strong>.</p>\n<p>2.  Click <strong>Add Integration</strong>.</p>\n<p>3.  Search for &quot;Phönix Bad Ottobrunn&quot;.</p>\n<h4>Configuration Variables</h4>\n<p>None needed.</p>"
+			title: "⚙️ Configuration",
+			html: "<p>| Key | Scope | Type | Description |</p>\n<p>| :--- | :--- | :--- | :--- |</p>\n<p>| <code>privacy_accepted</code> | <code>config:privacy</code> | <code>string/auto</code> | I understand and accept this data processing |</p>"
 		},
 		{
-			id: "bug-reporting",
-			title: "Bug reporting",
-			html: "<p>Open an issue over at <a href=\"https://github.com/FaserF/ha-phoenixbad/issues\" target=\"_blank\" rel=\"noopener noreferrer\">github issues</a>. Please prefer sending over a log with debugging enabled.</p>\n<p>To enable debugging enter the following in your configuration.yaml</p>\n<pre><code>\nlogger:\n    logs:\n        custom_components.phoenix_bad: debug\n</code></pre>\n<p>You can then find the log in the HA settings -&gt; System -&gt; Logs -&gt; Enter &quot;phoenix_bad&quot; in the search bar -&gt; &quot;Load full logs&quot;</p>"
+			id: "automatic-faserf-ecosystem-connectors",
+			title: "🔗 Automatic FaserF Ecosystem Connectors",
+			html: "<p>| Connector | Protocol | Integration |</p>\n<p>| :--- | :--- | :--- |</p>\n<p>| <strong>Home Assistant Supervisor / Core</strong> | <code>native</code> | Standardized <code>faserf-ha-templates</code> / <code>faserf-addon-sdk</code> lifecycle &amp; repairs |</p>"
 		},
 		{
-			id: "thanks-to",
-			title: "Thanks to",
-			html: "<p>The data is coming from the corresponding <a href=\"https://phoenixbad.de/\" target=\"_blank\" rel=\"noopener noreferrer\">phoenixbad.de</a> website.</p>"
+			id: "troubleshooting",
+			title: "🛠️ Troubleshooting",
+			html: "<ul>\n<li><code>cannot_connect</code>: Failed to connect. Please check host, network, or service availability.</li>\n<li><code>invalid_auth</code>: Invalid authentication credentials.</li>\n<li><code>invalid_url</code>: Invalid URL format.</li>\n<li><code>no_results</code>: No matching results found. Please adjust your search.</li>\n<li><code>privacy_required</code>: Please confirm the data processing notice to continue.</li>\n<li><code>timeout</code>: Connection timed out. Please try again.</li>\n<li><code>unknown</code>: Unexpected error occurred.</li>\n</ul>"
 		},
 		{
 			id: "installation",
@@ -400,10 +405,14 @@ var re = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 				description: "{start_banner}\n\nConfigure your Phoenix-Bad sensor."
 			},
 			privacy: {
-				data: { privacy_accepted: "I understand and accept this data processing" },
+				data: {
+					privacy_accepted: "I understand and accept this data processing",
+					sentinel_issues_opt_in: "Optional: Share redacted error & diagnostic reports via HA Sentinel",
+					sentinel_analytics_opt_in: "Optional: Share anonymous usage counters via HA Sentinel"
+				},
 				dataDescriptions: {},
 				title: "Data Processing & Privacy",
-				description: "**{integration_name}** — Transparency Summary:\n\n- **Data processed:** {data_scope}\n- **External APIs / Data sources:** {external_apis}\n- **Destination:** {destination}\n- **Update frequency:** {frequency}\n- **Local storage:** {storage}"
+				description: "**{integration_name}** — Transparency Summary:\n\n- **Data processed:** {data_scope}\n- **External APIs / Data sources:** {external_apis}\n- **Destination:** {destination}\n- **Update frequency:** {frequency}\n- **Local storage:** {storage}\n\n{sentinel_status_hint}"
 			},
 			reconfigure: {
 				data: {},
@@ -418,7 +427,11 @@ var re = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 				description: "Configure integration options."
 			}
 		},
-		flatLabels: { privacy_accepted: "I understand and accept this data processing" },
+		flatLabels: {
+			privacy_accepted: "I understand and accept this data processing",
+			sentinel_issues_opt_in: "Optional: Share redacted error & diagnostic reports via HA Sentinel",
+			sentinel_analytics_opt_in: "Optional: Share anonymous usage counters via HA Sentinel"
+		},
 		flatDescriptions: {}
 	}
 }, ae = "faserf-theme", oe = "faserf-oled", se = "data-faserf-eco", ce = "data-faserf-brand", le = "data-faserf-theme", ue = "data-faserf-oled", de = [
