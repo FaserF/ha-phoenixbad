@@ -12,6 +12,11 @@ from homeassistant.helpers.update_coordinator import (
     UpdateFailed,
 )
 
+try:
+    from homeassistant.helpers.update_coordinator import UpdateFailedUnreachable
+except ImportError:
+    UpdateFailedUnreachable = UpdateFailed  # type: ignore[misc,assignment]
+
 from .api import OccupancyData, PhoenixBadApiClient, PhoenixBadApiError
 from .const import DEFAULT_SCAN_INTERVAL, DOMAIN
 
@@ -57,4 +62,7 @@ class PhoenixBadCoordinator(DataUpdateCoordinator[dict[str, OccupancyData]]):
             _LOGGER.debug("Successfully fetched data for %d areas", len(data))
             return data
         except PhoenixBadApiError as err:
-            raise UpdateFailed(f"Error communicating with API: {err}") from err
+            msg = f"{type(err).__name__}: {err}" if str(err) else type(err).__name__
+            if any(k in msg.lower() for k in ("timeout", "connect", "unreachable")):
+                raise UpdateFailedUnreachable(f"Phoenix Bad unreachable: {msg}") from err
+            raise UpdateFailed(f"Error communicating with API: {msg}") from err
