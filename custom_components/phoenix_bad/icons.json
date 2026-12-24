@@ -1,0 +1,12 @@
+{
+  "entity": {
+    "sensor": {
+      "occupancy": {
+        "default": "mdi:pool"
+      },
+      "opening_hours": {
+        "default": "mdi:clock-outline"
+      }
+    }
+  }
+}

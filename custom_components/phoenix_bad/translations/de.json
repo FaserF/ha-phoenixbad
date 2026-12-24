@@ -21,7 +21,7 @@
       }
     },
     "abort": {
-      "already_configured": "Ein Phönix Bad ist bereits konfiguriert. Bitte entfernen Sie die bestehende Konfiguration, um eine neue hinzuzufügen.",
+      "already_configured": "Ein Phönix Bad ist bereits konfiguriert. Bitte entferne die bestehende Konfiguration, um eine neue hinzuzufügen.",
       "reauth_successful": "Erneute Authentifizierung erfolgreich.",
       "reconfigure_successful": "Konfiguration erfolgreich aktualisiert.",
       "single_instance_allowed": "Es wird nur eine Instanz unterstützt.",
