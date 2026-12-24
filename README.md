@@ -28,9 +28,9 @@ Homeassistant Integration for Phönix Bad Ottobrunn occupancy
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
-## 📖 Documentation & Guides
+## 📖 Website, Live Demo & Documentation
 
-> Browse the interactive documentation UI at **[https://faserf.github.io/ha-phoenixbad/](https://faserf.github.io/ha-phoenixbad/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+> Explore the website & interactive documentation at **[https://faserf.github.io/ha-phoenixbad/](https://faserf.github.io/ha-phoenixbad/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
 
 [🛡️ Security](https://faserf.github.io/ha-phoenixbad/security/)
 <!-- readme:docs-end -->
