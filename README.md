@@ -1,14 +1,14 @@
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=Ph%C3%B6nix-Bad%20Ottobrunn&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Homeassistant%20Integration%20for%20Ph%C3%B6nix%20Bad%20Ottobrunn%20occupancy&descAlignY=68&descSize=18" alt="Phönix-Bad Ottobrunn Banner" width="100%">
+  <img src="https://opengraph.githubassets.com/1/FaserF/ha-phoenixbad" alt="Phönix-Bad Ottobrunn Banner" width="100%">
 </p>
 <!-- ha-marketplace:exclude-end -->
 
 # Phönix-Bad Ottobrunn
 
 <!-- ha-marketplace:exclude-start -->
-[![CI](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/ha-phoenixbad/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-phoenixbad/latest/phoenix_bad.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-phoenixbad/releases)
 [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-phoenixbad?style=flat-square)](https://github.com/FaserF/ha-phoenixbad/releases)
 [![License](https://img.shields.io/github/license/FaserF/ha-phoenixbad.svg?style=flat-square)](LICENSE)
@@ -21,16 +21,13 @@ Homeassistant Integration for Phönix Bad Ottobrunn occupancy
 
 ## 🧭 Quick Links
 
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [📖 Docs](https://faserf.github.io/ha-phoenixbad/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-phoenixbad/issues) |
-| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+[📖 Docs](https://faserf.github.io/ha-phoenixbad/) · [✨ Features](#-features) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/ha-phoenixbad/issues) · [🏠 All HA Projects](https://fabiseitz.de/ha) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
-## 📖 Documentation & Guides
+## 📖 Website, Live Demo & Documentation
 
-> Browse the interactive documentation UI at **[https://faserf.github.io/ha-phoenixbad/](https://faserf.github.io/ha-phoenixbad/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+> Explore the website & interactive documentation at **[https://faserf.github.io/ha-phoenixbad/](https://faserf.github.io/ha-phoenixbad/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
 
 [🛡️ Security](https://faserf.github.io/ha-phoenixbad/security/)
 <!-- readme:docs-end -->

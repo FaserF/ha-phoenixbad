@@ -1,6 +1,4 @@
-# FaserF Fleet Repository Configuration
-# Schema version: 1.3
-
+# Repository Configuration
 type: ha-integration
 ha_integration:
   domain: phoenix_bad
@@ -41,11 +39,11 @@ readme:
   managed: true
   owner: FaserF
   repo_name: ha-phoenixbad
-  title: Phönix-Bad Ottobrunn
-  tagline: Homeassistant Integration for Phönix Bad Ottobrunn occupancy
+  title: "Ph\xF6nix-Bad Ottobrunn"
+  tagline: "Homeassistant Integration for Ph\xF6nix Bad Ottobrunn occupancy"
   docs_url: https://faserf.github.io/ha-phoenixbad/
   banner:
-    mode: capsule
+    mode: github
   quick_links: true
   show_support: true
   show_agent_commands: true
