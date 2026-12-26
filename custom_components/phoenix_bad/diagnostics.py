@@ -13,6 +13,30 @@ from .coordinator import PhoenixBadCoordinator
 
 TO_REDACT = {
     "entry_id",
+    "api_key",
+    "token",
+    "password",
+    "secret",
+    "email",
+    "username",
+    "host",
+    "url",
+    "ip",
+    "ip_address",
+    "phone",
+}
+ISSUE_KEYS_TO_REDACT: set[str] = {
+    "api_key",
+    "token",
+    "password",
+    "secret",
+    "email",
+    "username",
+    "host",
+    "url",
+    "ip",
+    "ip_address",
+    "phone",
 }
 
 
