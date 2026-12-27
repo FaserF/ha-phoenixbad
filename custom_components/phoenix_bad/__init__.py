@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-from .pii_migration import async_sanitize_entry_and_registry
-
 import logging
 from typing import Any
 
@@ -15,6 +13,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from .const import DOMAIN, PLATFORMS
 from .coordinator import PhoenixBadCoordinator
 from .frontend import async_setup_frontend
+from .pii_migration import async_sanitize_entry_and_registry
 
 _LOGGER = logging.getLogger(__name__)
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
@@ -28,6 +27,7 @@ async def async_setup(hass: HomeAssistant, config: dict) -> Any:  # pylint: disa
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> Any:
     """Set up Phönix-Bad from a config entry."""
+    await async_sanitize_entry_and_registry(hass, entry, "Phoenix-Bad")
     _LOGGER.debug("Setting up Phönix-Bad entry with entry_id: %s", entry.entry_id)
 
     session = async_get_clientsession(hass)
