@@ -1,50 +1,44 @@
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=Ph%C3%B6nix-Bad%20Ottobrunn&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Homeassistant%20Integration%20for%20Ph%C3%B6nix%20Bad%20Ottobrunn%20occupancy&descAlignY=68&descSize=18" alt="Phönix-Bad Ottobrunn Banner" width="100%">
+  <img src="https://opengraph.githubassets.com/1/FaserF/ha-phoenixbad" alt="Phönix-Bad Ottobrunn Banner" width="100%">
 </p>
 <!-- ha-marketplace:exclude-end -->
 
 # Phönix-Bad Ottobrunn
 
 <!-- ha-marketplace:exclude-start -->
-[![CI](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml)
-[![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-phoenixbad/latest/phoenix_bad.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-phoenixbad/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/ha-phoenixbad/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/ha-phoenixbad/actions/workflows/ci.yml)
+[![Downloads](https://img.shields.io/github/downloads/FaserF/ha-phoenixbad/latest/phoenix_bad.zip?label=Downloads&style=flat-square)](https://github.com/FaserF/ha-phoenixbad/releases)
 [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-phoenixbad?style=flat-square)](https://github.com/FaserF/ha-phoenixbad/releases)
-[![License](https://img.shields.io/github/license/FaserF/ha-phoenixbad.svg?style=flat-square)](LICENSE)
-[![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-phoenixbad&category=integration)
+[![License](https://img.shields.io/github/license/FaserF/ha-phoenixbad?style=flat-square)](LICENSE)
+[![Home Assistant Marketplace](https://img.shields.io/badge/HA-Marketplace-blue?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-phoenixbad&category=integration)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=phoenix_bad)
-[![Documentation](https://img.shields.io/badge/docs-Astro_Starlight-blue.svg?style=flat-square)](https://faserf.github.io/ha-phoenixbad/)
+[![Documentation](https://img.shields.io/badge/docs-Documentation-blue?style=flat-square)](https://faserf.github.io/ha-phoenixbad/)
 <!-- ha-marketplace:exclude-end -->
 
 Homeassistant Integration for Phönix Bad Ottobrunn occupancy
 
 ## 🧭 Quick Links
 
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [📖 Docs](https://faserf.github.io/ha-phoenixbad/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-phoenixbad/issues) |
-| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+[📖 Docs](https://faserf.github.io/ha-phoenixbad/) · [🚀 Quickstart](#-quickstart) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/ha-phoenixbad/issues) · [🏠 All HA Projects](https://fabiseitz.de/ha) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
-## 📖 Documentation & Guides
+## 📖 Website, Live Demo & Documentation
 
-> Browse the interactive documentation UI at **[https://faserf.github.io/ha-phoenixbad/](https://faserf.github.io/ha-phoenixbad/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+> Explore the documentation at **[https://faserf.github.io/ha-phoenixbad/](https://faserf.github.io/ha-phoenixbad/)** — configuration guides, usage examples, and troubleshooting.
 
 [🛡️ Security](https://faserf.github.io/ha-phoenixbad/security/)
 <!-- readme:docs-end -->
 
 <!-- readme:auto-start -->
 
-## 🏗️ Architecture Overview
+## 🏗️ Overview
 
-Homeassistant Integration for Phönix Bad Ottobrunn occupancy (`v1.3.4-dev0`)
+Homeassistant Integration for Phönix Bad Ottobrunn occupancy
 
-- **Type:** `ha-integration`
-- **Repository:** `https://github.com/FaserF/ha-phoenixbad`
-- **HA Domain:** `phoenix_bad` (`cloud_polling`)
-- **Detected CLI Flags:** 3 option(s)
+- **Home Assistant Domain:** `phoenix_bad` (`cloud_polling`)
 
 ## 📋 Prerequisites
 
@@ -53,7 +47,7 @@ Homeassistant Integration for Phönix Bad Ottobrunn occupancy (`v1.3.4-dev0`)
 
 ## 🚀 Quickstart
 
-1. Install via **Home Assistant Marketplace (fka HACS)** or copy `custom_components/phoenix_bad` into your HA `/config/custom_components/`.
+1. Install via **Home Assistant Marketplace** or copy `custom_components/phoenix_bad` into your HA `/config/custom_components/`.
 2. Restart Home Assistant.
 3. Go to **Settings → Devices & Services → Add Integration** and select **Phönix-Bad Ottobrunn**.
 
@@ -65,9 +59,9 @@ Homeassistant Integration for Phönix Bad Ottobrunn occupancy (`v1.3.4-dev0`)
 | `sentinel_issues_opt_in` | `config:privacy` | `string/auto` | Optional: Share redacted error & diagnostic reports via HA Sentinel |
 | `sentinel_analytics_opt_in` | `config:privacy` | `string/auto` | Optional: Share anonymous usage counters via HA Sentinel |
 
-## 🔗 Automatic FaserF Ecosystem Connectors
+## 🔌 Integrations & Protocols
 
-| Connector | Protocol | Integration |
+| Integration | Protocol | Description |
 | :--- | :--- | :--- |
 | **Home Assistant Supervisor / Core** | `native` | Standardized `faserf-ha-templates` / `faserf-addon-sdk` lifecycle & repairs |
 
@@ -115,19 +109,11 @@ More sponsorship options: [https://github.com/sponsors/FaserF](https://github.co
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
-## 🤖 Autonomous Agent Commands
-
-Interact with `faserf-hermes-agent[bot]` in issues and pull requests:
-
-- `@faserf-hermes-agent review` — Request an on-demand automated code review.
-- `@faserf-hermes-agent resolve` — Request autonomous investigation and bugfix PR generation.
-- `@faserf-hermes-agent help` — Display supported commands and capabilities.
-
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/ha-phoenixbad/issues).
 
 ## 📄 License
 
-Distributed under the [MIT License](LICENSE).
+Distributed under the [Apache-2.0 License](LICENSE).
 <!-- readme:footer-end -->
